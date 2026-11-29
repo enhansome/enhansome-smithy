@@ -33,7 +33,7 @@ Official Smithy team projects with the 🚧 icon next to them are still a work-i
 
 ## Build tools
 
-* [Mill Plugin](https://disneystreaming.github.io/smithy4s/docs/overview/installation/#mill) - Community supported plugin that integrates smithy with the [Mill build tool](https://github.com/com-lihaoyi/mill) ⭐ 2,806 | 🐛 248 | 🌐 Scala | 📅 2026-11-27.
+* [Mill Plugin](https://disneystreaming.github.io/smithy4s/docs/overview/installation/#mill) - Community supported plugin that integrates smithy with the [Mill build tool](https://github.com/com-lihaoyi/mill) ⭐ 2,806 | 🐛 247 | 🌐 Scala | 📅 2026-11-28.
 * [Smithy CLI](https://github.com/smithy-lang/smithy/tree/main/smithy-cli) ⭐ 2,409 | 🐛 111 | 🌐 Java | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> - Smithy CLI is used to build, validate, diff, and transform Smithy models.
 * [Gradle Plugin](https://github.com/smithy-lang/smithy-gradle-plugin) ⭐ 34 | 🐛 4 | 🌐 Java | 📅 2026-11-18 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> - Integrates Smithy with the Gradle build system.
 * [Smithy Cargo](https://github.com/mellemahp/smithy-cargo) ⭐ 4 | 🐛 0 | 🌐 Rust | 📅 2026-01-31 - Community supported build tool that integrates smithy with Cargo build scripts (`build.rs`)
@@ -45,7 +45,7 @@ Official Smithy team projects with the 🚧 icon next to them are still a work-i
 
 * [Rust](https://github.com/awslabs/smithy-rs) ⭐ 686 | 🐛 454 | 🌐 Rust | 📅 2026-11-28 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Rust.
 * [Scala](https://github.com/disneystreaming/smithy4s) ⭐ 404 | 🐛 123 | 🌐 Scala | 📅 2026-11-27 - Community plugin for generation of clients/servers in Scala.
-* [TypeScript](https://github.com/awslabs/smithy-typescript) ⭐ 331 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Typescript.
+* [TypeScript](https://github.com/awslabs/smithy-typescript) ⭐ 332 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Typescript.
 * [Golang](https://github.com/aws/smithy-go) ⭐ 259 | 🐛 54 | 🌐 Java | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Golang.
 * [Kotlin](https://github.com/awslabs/smithy-kotlin) ⭐ 110 | 🐛 60 | 🌐 Kotlin | 📅 2026-11-25 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> - Client code generation for Kotlin.
 * [Python](https://github.com/smithy-lang/smithy-python) ⭐ 89 | 🐛 29 | 🌐 Python | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Python.
@@ -53,16 +53,16 @@ Official Smithy team projects with the 🚧 icon next to them are still a work-i
 * [Ruby](https://github.com/awslabs/smithy-ruby) ⭐ 45 | 🐛 0 | 🌐 Ruby | 📅 2026-11-24 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Ruby.
 * [Swift](https://github.com/awslabs/smithy-swift) ⭐ 38 | 🐛 21 | 🌐 Smithy | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Client code generation for Swift.
 * [Dafny](https://github.com/awslabs/smithy-dafny) ⭐ 19 | 🐛 127 | 🌐 Java | 📅 2026-03-30 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Code generation tools for the [Dafny](https://dafny.org/) verification-aware programming language.
-* [C#](https://github.com/thomaslaich/smithy-dotnet) ⭐ 19 | 🐛 6 | 🌐 C# | 📅 2026-11-27 - Community plugin for generation of clients/servers in C#.
+* [C#](https://github.com/thomaslaich/smithy-dotnet) ⭐ 19 | 🐛 5 | 🌐 C# | 📅 2026-11-28 - Community plugin for generation of clients/servers in C#.
 * [Erlang, Elixir, Gleam](https://github.com/f34nk/smithy-beam) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2026-10-28 - Community plugin for generating clients and servers targeting BEAM languages: Erlang, Elixir, Gleam
 
 ### Server Code Generators
 
 * [Rust](https://github.com/awslabs/smithy-rs) ⭐ 686 | 🐛 454 | 🌐 Rust | 📅 2026-11-28 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Server generator for Rust.
 * [Scala](https://github.com/disneystreaming/smithy4s) ⭐ 404 | 🐛 123 | 🌐 Scala | 📅 2026-11-27 - Community plugin for generation of clients/servers in Scala.
-* [TypeScript](https://github.com/awslabs/smithy-typescript) ⭐ 331 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Server generator for TypeScript.
+* [TypeScript](https://github.com/awslabs/smithy-typescript) ⭐ 332 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Server generator for TypeScript.
 * [Java](https://github.com/smithy-lang/smithy-java) ⭐ 72 | 🐛 48 | 🌐 Java | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Server code generation for Java.
-* [C#](https://github.com/thomaslaich/smithy-dotnet) ⭐ 19 | 🐛 6 | 🌐 C# | 📅 2026-11-27 - Community plugin for generation of clients/servers in C#.
+* [C#](https://github.com/thomaslaich/smithy-dotnet) ⭐ 19 | 🐛 5 | 🌐 C# | 📅 2026-11-28 - Community plugin for generation of clients/servers in C#.
 * [Erlang, Elixir, Gleam](https://github.com/f34nk/smithy-beam) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2026-10-28 - Community plugin for generating clients and servers targeting BEAM languages: Erlang, Elixir, Gleam
 
 ## Learning resources
@@ -76,7 +76,7 @@ Official Smithy team projects with the 🚧 icon next to them are still a work-i
 
 * [Smithy LSP](https://github.com/awslabs/smithy-language-server) ⭐ 46 | 🐛 27 | 🌐 Java | 📅 2026-11-26 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - A Language Server Protocol implementation for the Smithy IDL.
 * [Visual Studio Code Plugin](https://github.com/awslabs/smithy-vscode) ⭐ 43 | 🐛 25 | 🌐 Smithy | 📅 2026-11-27 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Visual Studio Code extension providing a Language Server Protocol implementation for the Smithy IDL.
-* [Tree Sitter Grammar for Smithy](https://github.com/indoorvivants/tree-sitter-smithy) ⭐ 23 | 🐛 5 | 🌐 JavaScript | 📅 2025-05-13 - Tree-sitter grammar for Smithy. Included in [Neovim](https://github.com/nvim-treesitter/nvim-treesitter) ⭐ 14,605 | 🐛 268 | 🌐 Tree-sitter Query | 📅 2026-11-21 and [Helix](https://docs.helix-editor.com/) by default.
+* [Tree Sitter Grammar for Smithy](https://github.com/indoorvivants/tree-sitter-smithy) ⭐ 23 | 🐛 5 | 🌐 JavaScript | 📅 2025-05-13 - Tree-sitter grammar for Smithy. Included in [Neovim](https://github.com/nvim-treesitter/nvim-treesitter) ⭐ 14,615 | 🐛 268 | 🌐 Tree-sitter Query | 📅 2026-11-28 and [Helix](https://docs.helix-editor.com/) by default.
 * [Intellij plugin](https://github.com/awslabs/smithy-intellij) ⭐ 11 | 🐛 8 | 🌐 Java | 📅 2026-10-01 <img src="/assets/smithy-anvil.svg" alt="(official)" title="Smithy Official" height="10px"> 🚧 - Provides IDE integration for the Smithy IDL within IntelliJ IDEA.
 * [Zed extension](https://github.com/joshrutkowski/zed-smithy) ⭐ 4 | 🐛 3 | 🌐 Tree-sitter Query | 📅 2025-06-17 - [Zed](https://zed.dev/) extension using [Tree-sitter grammar for Smithy](https://github.com/indoorvivants/tree-sitter-smithy) ⭐ 23 | 🐛 5 | 🌐 JavaScript | 📅 2025-05-13.
 * [iancaffey/smithy-intellij-plugin](https://github.com/iancaffey/smithy-intellij-plugin) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-10 - Community plugin for IDE integration for the Smithy IDL in Intellij IDEA.
@@ -137,4 +137,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

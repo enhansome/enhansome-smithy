@@ -15,8 +15,8 @@
             "id": 107214500,
             "language": "Scala",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:31:36Z",
-            "open_issues": 248,
+            "last_commit": "2026-11-28T18:00:20Z",
+            "open_issues": 247,
             "owner": "com-lihaoyi",
             "repo": "mill",
             "stars": 2806,
@@ -190,7 +190,7 @@
                 "open_issues": 116,
                 "owner": "smithy-lang",
                 "repo": "smithy-typescript",
-                "stars": 331,
+                "stars": 332,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:11:08.945Z"
@@ -357,8 +357,8 @@
                 "id": 1215224971,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:12:29Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-28T15:54:44Z",
+                "open_issues": 5,
                 "owner": "thomaslaich",
                 "repo": "smithy-dotnet",
                 "stars": 19,
@@ -479,7 +479,7 @@
                 "open_issues": 116,
                 "owner": "smithy-lang",
                 "repo": "smithy-typescript",
-                "stars": 331,
+                "stars": 332,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:11:08.945Z"
@@ -517,8 +517,8 @@
                 "id": 1215224971,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:12:29Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-28T15:54:44Z",
+                "open_issues": 5,
                 "owner": "thomaslaich",
                 "repo": "smithy-dotnet",
                 "stars": 19,
@@ -1155,7 +1155,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:58:53.744Z",
+    "last_updated": "2026-11-29T00:37:07.354Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Smithy is a curated list of awesome build-tools, code-generators, examples, and other resources related to the Smithy IDL.",
